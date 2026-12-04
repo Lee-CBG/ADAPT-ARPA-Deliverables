@@ -1,0 +1,8 @@
+Metric	Patients positive	Mean	Median	Q1	Q3	Min	Max	Total
+TRA unique CDR3nt	78	60.21	34.0	13.0	77.75	0	370	4817
+TRB unique CDR3nt	78	68.11	35.0	16.0	91.25	0	536	5449
+TRA in-frame CDR3aa	78	54.81	30.5	11.75	71.75	0	327	4385
+TRB in-frame CDR3aa	78	65.6	32.5	16.0	85.5	0	518	5248
+TRG in-frame CDR3aa	53	2.48	1.0	0.0	3.0	0	17	198
+TRD in-frame CDR3aa	24	0.42	0.0	0.0	1.0	0	3	34
+Screened CDR3beta	78	65.6	32.5	16.0	85.5	0	518	5248
